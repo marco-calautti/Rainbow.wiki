@@ -1,11 +1,13 @@
 In order to build Rainbow you will need **git** installed and included in your PATH environment variable.
 
 ## Windows
-On Windows you will need Visual Studio (Express) for Desktop 2013.
+On Windows you will need the .NET Framework 3.5 and Visual Studio (Express) for Desktop 2013.
 
-Move into a directory with write permissions and run:
+Move into a directory with write permissions and clone the repository:
 
 `git clone https://github.com/marco-calautti/Rainbow.git`
+
+**You MUST CLONE the repository. Downloading the zip package from github will prevent Rainbow from compiling.**
 
 Open **Rainbow.sln** in Visual Studio.
 
@@ -16,9 +18,11 @@ The compiled files will be found in Rainbow.App\bin\v3.5\Release.
 ## Linux/OSX: 
 First install mono 2.10 or greater and the MonoDevelop IDE.
 
-Move into a directory with write permissions and run:
+Move into a directory with write permissions and clone the repository:
 
 `git clone https://github.com/marco-calautti/Rainbow.git`
+
+**You MUST CLONE the repository. Downloading the zip package from github will prevent Rainbow from compiling.**
 
 Open **Rainbow.sln** in MonoDevelop.
 
