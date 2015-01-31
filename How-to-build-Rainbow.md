@@ -18,6 +18,8 @@ The compiled files will be found in Rainbow.App\bin\v3.5\Release.
 ## Linux/OSX: 
 First install mono 2.10 or greater and the MonoDevelop IDE.
 
+On OSX you will also need Xcode and the Xcode command line tools. Please refer to [this guide](http://www.hongkiat.com/blog/mountain-lion-git-fix/).
+
 Move into a directory with write permissions and clone the repository:
 
 `git clone https://github.com/marco-calautti/Rainbow.git`
