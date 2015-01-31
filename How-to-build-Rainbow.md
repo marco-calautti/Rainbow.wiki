@@ -22,6 +22,6 @@ Move into a directory with write permissions and run:
 
 Open **Rainbow.sln** in MonoDevelop.
 
-Select **Release** as the build target and press F8.
+Select **Release** as the build configuration and press F8.
 
 The compiled files will be found in Rainbow.App/bin/v3.5/Release.
