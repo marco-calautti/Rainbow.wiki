@@ -27,7 +27,7 @@ Move to a directory with write permissions and clone the repository:
 
 **You MUST CLONE the repository. Downloading the zip package from github will prevent Rainbow from compiling.**
 
-Open **Rainbow.sln** in MonoDevelop.
+Open **Rainbow.sln** in MonoDevelop/Xamarin Studio.
 
 Select **Release** as the build configuration and press F8.
 
