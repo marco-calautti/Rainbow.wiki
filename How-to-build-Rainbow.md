@@ -18,7 +18,7 @@ The compiled files will be found in Rainbow.App\bin\v3.5\Release.
 ## Linux/OSX: 
 On Linux, install MonoDevelop along with all its dependencies with your distribution's package manager.
 
-On OSX, install Xamarin Studio from the [official site](http://www.monodevelop.com/download/) along with the Mono+GTK# package.
+On OSX, download Xamarin Studio from the [official site](http://www.monodevelop.com/download/) along with the Mono+GTK# package.
 You will also need the XCode command line tools. Please refer to [this guide](http://www.hongkiat.com/blog/mountain-lion-git-fix/).
 
 Move into a directory with write permissions and clone the repository:
