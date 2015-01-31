@@ -3,7 +3,7 @@ In order to build Rainbow you will need **git** installed and included in your P
 ## Windows
 On Windows you will need the .NET Framework 3.5 and Visual Studio (Express) for Desktop 2013.
 
-Move into a directory with write permissions and clone the repository:
+Move to a directory with write permissions and clone the repository:
 
 `git clone https://github.com/marco-calautti/Rainbow.git`
 
@@ -21,7 +21,7 @@ On Linux, install MonoDevelop along with all its dependencies with your distribu
 On OSX, download Xamarin Studio from the [official site](http://www.monodevelop.com/download/) along with the Mono+GTK# package.
 You will also need the XCode command line tools. Please refer to [this guide](http://www.hongkiat.com/blog/mountain-lion-git-fix/).
 
-Move into a directory with write permissions and clone the repository:
+Move to a directory with write permissions and clone the repository:
 
 `git clone https://github.com/marco-calautti/Rainbow.git`
 
