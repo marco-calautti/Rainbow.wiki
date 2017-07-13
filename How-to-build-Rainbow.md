@@ -1,7 +1,7 @@
 In order to build Rainbow you will need **git** installed and included in your PATH environment variable.
 
 ## Windows
-On Windows you will need the .NET Framework 3.5 and Visual Studio (Express) for Desktop 2013.
+On Windows you will need the .NET Framework 4.0 and Visual Studio Community 2015.
 
 Move to a directory with write permissions and clone the repository:
 
