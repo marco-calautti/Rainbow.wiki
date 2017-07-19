@@ -1,7 +1,7 @@
 ## General
 [How to build Rainbow](https://github.com/marco-calautti/Rainbow/wiki/How-to-build-Rainbow)
 
-## File Formats
+## File Formats Specification
 [EFX (Tactics Ogre: Let Us Cling Together for PSP)](https://github.com/marco-calautti/Rainbow/wiki/EFX-File-Format)
 
 [TIM2 (PS2/PSP games)](https://github.com/marco-calautti/Rainbow/wiki/TIM2-File-Format)
