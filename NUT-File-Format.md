@@ -54,7 +54,7 @@ Each texture has its own header, followed by image and (eventually) palette data
 </td>
 </tr>
 
-  <tr><td>0x10</td><td>Image data format</td><td>uint8</td><td>1</td><td>0</td></tr>
+  <tr><td>0x10</td><td>Texture format</td><td>uint8</td><td>1</td><td>0</td></tr>
   <tr><td>0x11</td><td>"nmipmaps": Number of Mipmaps</td><td>uint8</td><td>1</td>
 <td>
 
