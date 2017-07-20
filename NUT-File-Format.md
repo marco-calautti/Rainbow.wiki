@@ -94,7 +94,7 @@ Each texture has its own header, followed by image and (eventually) palette data
   <tr><td>0x14</td><td>Width</td><td>uint16</td><td>2</td><td>Width in pixel of this texture.</td></tr>
   <tr><td>0x16</td><td>Height</td><td>uint16</td><td>2</td><td>Height in pixel of this texture.</td></tr>
   <tr><td>0x18</td><td>Hardware related data</td><td>bytes</td><td>24</td><td>Data only useful for the underlying hardware.</td></tr>
-  <tr><td>0x30</td><td>Custom User data (optional)</td><td>bytes</td><td>"header_length"-0x30</td><td>Additional, optional data added by the game's developers.</td></tr>
+  <tr><td>0x30</td><td>Custom User data (optional)</td><td>bytes</td><td>"header_length"-<br/>0x30</td><td>Additional, optional data added by the game's developers.</td></tr>
  </tbody>
 </table>
 
