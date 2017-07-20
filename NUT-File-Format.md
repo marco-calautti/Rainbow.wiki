@@ -117,7 +117,7 @@ Using this number, the palette format field and the bpp, one can derive the numb
 
 The calculation is as follows:
 First, compute the size of a single color in the palette data "color_size", according to the palette format.
-Then, the number of palettes is given by "npalettes" = "palette_length" / "color_size".
+Then, the number of palettes is given by "npalettes" = "palette_length" / ("ncolors" x "color_size").
 
 <table>
 <thead><tr><th>Description</th></tr></thead>
