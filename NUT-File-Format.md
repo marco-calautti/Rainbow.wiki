@@ -38,7 +38,7 @@ Each texture has its own header, followed by image and (eventually) palette data
   <tr><td>0x4</td><td>"pal_length": Length of palette data (in bytes)</td><td>uint32</td><td>4</td><td>-</td></tr>
   <tr><td>0x8</td><td>"img_length": Length of image data (in bytes)</td><td>uint32</td><td>4</td><td>-</td></tr>
   <tr><td>0xC</td><td>"header_length": length of this texture header (in bytes)</td><td>uint16</td><td>2</td><td>-</td></tr>
-  <tr><td>0xE</td><td>"ncolors": Palette's colors count</td><td>uint16</td><td>2</td>
+  <tr><td>0xE</td><td>"ncolors": Number of colors in each palette</td><td>uint16</td><td>2</td>
 <td>
 
 <table>
@@ -47,8 +47,8 @@ Each texture has its own header, followed by image and (eventually) palette data
 </thead>
 <tbody>
 <tr><td>0</td><td>This texture has no palette (it is a direct color image).</td></tr>
-<tr><td>0x10 (16)</td><td>This texture's image data is encoded as 4 bits indexes (see Image data format field below).</td></tr>
-<tr><td>0x100 (256)</td><td>This texture's image data is encoded as 8 bits indexes (see Image data format field below).</td></tr>
+<tr><td> &lt;0x10 (16)</td><td>This texture's image data is encoded as 4 bits indexes (see Image data format field below).</td></tr>
+<tr><td>&lt;0x100 (256)</td><td>This texture's image data is encoded as 8 bits indexes (see Image data format field below).</td></tr>
 </tbody>
 </table>
 
