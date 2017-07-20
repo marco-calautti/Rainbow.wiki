@@ -5,7 +5,7 @@
 * **Endiannes:** Big Endian
 * **Rainbow's implementation:** [NUTTexture.Serializer](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Formats/Implementation/NUTTexture.Serializer.cs),
  [NamcoTexture.Serializer](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Formats/Implementation/NamcoTexture.Serializer.cs)
-* **Additional info:** It is a specialized version of a more general format supposedly developed by Namco
+* **Additional info:** Specialized version of a more general format supposedly developed by Namco
 # Format Specification
 
 ## Main Header
