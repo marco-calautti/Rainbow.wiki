@@ -11,3 +11,9 @@
 [NUT (Gamecube/Wii and other Nintendo consoles)](https://github.com/marco-calautti/Rainbow/wiki/NUT-File-Format)
 
 [TX48 (Super Robot Wars MX P for PSP)](https://github.com/marco-calautti/Rainbow/wiki/TX48-File-Format)
+
+## Color Codecs
+
+## Index Codecs
+
+## Image Filters
