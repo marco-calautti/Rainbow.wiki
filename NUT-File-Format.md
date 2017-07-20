@@ -47,8 +47,8 @@ Each texture has its own header, followed by image and (eventually) palette data
 </thead>
 <tbody>
 <tr><td>0</td><td>This texture has no palette (it is a direct color image).</td></tr>
-<tr><td> &lt;0x10 (16)</td><td>This texture's image data is encoded as 4 bits indexes (see Image data format field below).</td></tr>
-<tr><td>&lt;0x100 (256)</td><td>This texture's image data is encoded as 8 bits indexes (see Image data format field below).</td></tr>
+<tr><td> &lt;=0x10 (16)</td><td>This texture's image data is encoded as 4 bits indexes (see Image data format field below).</td></tr>
+<tr><td>&lt;=0x100 (256)</td><td>This texture's image data is encoded as 8 bits indexes (see Image data format field below).</td></tr>
 </tbody>
 </table>
 
