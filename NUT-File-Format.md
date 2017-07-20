@@ -37,7 +37,23 @@ Each texture has its own header, followed by image and (eventually) palette data
   <tr><td>0x4</td><td>"pal_length": Length of palette data (in bytes)</td><td>uint32</td><td>4</td><td>-</td></tr>
   <tr><td>0x8</td><td>"img_length": Length of image data (in bytes)</td><td>uint32</td><td>4</td><td>-</td></tr>
   <tr><td>0xC</td><td>"header_length": length of this texture header (in bytes)</td><td>uint16</td><td>2</td><td>-</td></tr>
-  <tr><td>0xE</td><td>"ncolors": Palette's colors count</td><td>uint16</td><td>2</td><td>Non-zero if "pal_length" != 0</td></tr>
+  <tr><td>0xE</td><td>"ncolors": Palette's colors count</td><td>uint16</td><td>2</td>
+<td>
+
+<table>
+<thead>
+<tr><th>Value</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>This texture has no palette (it is a direct color image).</td></tr>
+<tr><td>0x10 (16)</td><td>This texture's image data is encoded as 4 bits indexes (see Image data format field below).</td></tr>
+<tr><td>0x100 (256)</td><td>This texture's image data is encoded as 8 bits indexes (see Image data format field below).</td></tr>
+</tbody>
+</table>
+
+</td>
+</tr>
+
   <tr><td>0x10</td><td>Image data format</td><td>uint8</td><td>1</td><td>0</td></tr>
   <tr><td>0x11</td><td>"nmipmaps": Number of Mipmaps</td><td>uint8</td><td>1</td>
 <td>
@@ -112,8 +128,7 @@ Each texture has its own header, followed by image and (eventually) palette data
 
 ### Palette data (only for textures with palettes)
 
-The palette data contains a total of "ncolors" colors, encoded as defined in the Palette's format field.
-Using this number, the palette format field and the bpp, one can derive the number of palettes inside the Palette data.
+Using the length of the palette data "palette_length", the number of colors "ncolors" and the palette format field, one can derive the number of palettes inside the Palette data.
 
 The calculation is as follows:
 First, compute the size of a single color in the palette data "color_size", according to the palette format.
