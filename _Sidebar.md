@@ -14,6 +14,8 @@
 
 ## Color Codecs
 
+[RGB565](https://github.com/marco-calautti/Rainbow/wiki/RGB565)
+
 ## Index Codecs
 
 ## Image Filters
