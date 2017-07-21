@@ -101,8 +101,8 @@ Each texture has its own header, followed by image and (eventually) palette data
 <tr><td>4</td><td>Valid only for direct color textures. Image data is encoded as <a href="#">GamecubeDXT1</a></td></tr>
 <tr><td>5</td><td>Valid only for paletted textures. Image data is encoded as 4 bits per pixel (bpp) indexes <a href="#">Indexed4Bpp</a></td></tr>
 <tr><td>6</td><td>Valid only for paletted textures. Image data is encoded as 8 bits per pixel (bpp) indexes <a href="#">Indexed8Bpp</a></td></tr>
-<tr><td>0xA</td><td>Valid only for direct color textures. Image data is encoded as <a href="#">I8</a></td></tr>
-<tr><td>0xB</td><td>Valid only for direct color textures. Image data is encoded as <a href="#">IA8</a></td></tr>
+<tr><td>0xA</td><td>Valid only for direct color textures. Image data is encoded as <a href="https://github.com/marco-calautti/Rainbow/wiki/I8">I8</a></td></tr>
+<tr><td>0xB</td><td>Valid only for direct color textures. Image data is encoded as <a href="https://github.com/marco-calautti/Rainbow/wiki/IA8">IA8</a></td></tr>
 </tbody>
 </table>
 
