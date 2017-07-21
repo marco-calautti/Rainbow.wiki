@@ -144,3 +144,7 @@ Then, the number of palettes is given by "npalettes" = "palette_length" / ("ncol
 <tr><td>Palette "npalettes"</td></tr>
 </tbody>
 </table>
+
+### Trailing padding
+
+Since each Texture header contains uint32 fields, it is probably needed to pad the end of each texture in order to 4-byte align the address of the next Texture header, as some CPUs (not sure about GC/Wii's) might not support unaligned reads.
