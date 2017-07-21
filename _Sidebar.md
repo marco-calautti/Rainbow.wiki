@@ -20,6 +20,8 @@
 
 [IA8](https://github.com/marco-calautti/Rainbow/wiki/IA8)
 
+[I8](https://github.com/marco-calautti/Rainbow/wiki/I8)
+
 ## Index Codecs
 
 ## Image Filters
