@@ -3,7 +3,7 @@
 * **Found in:** Gamecube/Wii games and possibly other Nintendo related games
 * **Type:** Color encoding
 * **Endiannes:** Any
-* **Rainbow's implementation:** [ColorCodecRGB5A3](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Encoding/Implementation/ColorCodecRGB5A3.cs), [ImageUtils](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Common/ImageUtils.cs).Conv3To8/Conv4To8/Conv5To8/Conv8To3/Conv8To5/Conv8To3
+* **Rainbow's implementation:** [ColorCodecRGB5A3](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Encoding/Implementation/ColorCodecRGB5A3.cs), [ImageUtils](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Common/ImageUtils.cs).Conv3To8/Conv4To8/Conv5To8/Conv8To3/Conv8To4/Conv8To5
 * **Additional info:** N/A
 
 # Codec Specification
