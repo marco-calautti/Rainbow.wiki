@@ -15,6 +15,7 @@
 ## Color Codecs
 
 [RGB565](https://github.com/marco-calautti/Rainbow/wiki/RGB565)
+
 [RGB5A3](https://github.com/marco-calautti/Rainbow/wiki/RGB5A3)
 ## Index Codecs
 
