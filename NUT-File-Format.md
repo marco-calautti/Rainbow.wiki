@@ -80,8 +80,8 @@ Each texture has its own header, followed by image and (eventually) palette data
 </thead>
 <tbody>
 <tr><td>0</td><td>Texture has no palette (it is a direct color image)</td></tr>
-<tr><td>1</td><td>Palette is a sequence of colors encoded as <a href="#">RGB565</a></td></tr>
-<tr><td>2</td><td>Palette is a sequence of colors encoded as <a href="#">RGB5A3</a></td></tr>
+<tr><td>1</td><td>Palette is a sequence of colors encoded as <a href="https://github.com/marco-calautti/Rainbow/wiki/RGB565">RGB565</a></td></tr>
+<tr><td>2</td><td>Palette is a sequence of colors encoded as <a href="https://github.com/marco-calautti/Rainbow/wiki/RGB5A3">RGB5A3</a></td></tr>
 <tr><td>3</td><td>Palette is a sequence of colors encoded as <a href="#">IA8</a></td></tr>
 <tr><td>0xB</td><td>Palette is a sequence of colors encoded as <a href="#">IA8</a> (not 100% sure about this)</td></tr>
 </tbody>
