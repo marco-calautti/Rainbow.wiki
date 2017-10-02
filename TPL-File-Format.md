@@ -1,1 +1,2 @@
-Work in progress.
+This section is work in progress.
+In the meanwhile, you can refer to the implementation of this format in Rainbow's code base [here](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Formats/Implementation/TPLTexture.Serializer.cs).
