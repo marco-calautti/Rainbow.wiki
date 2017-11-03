@@ -2,7 +2,7 @@
 * **Format Name:** NUT
 * **Found in:** Gamecube/Wii and possibly other Nintendo related games
 * **Type:** Multi-texture archive
-* **Endiannes:** Big Endian
+* **Endianness:** Big Endian
 * **Rainbow's implementation:** [NUTTexture.Serializer](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Formats/Implementation/NUTTexture.Serializer.cs),
  [NamcoTexture.Serializer](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Formats/Implementation/NamcoTexture.Serializer.cs)
 * **Additional info:** Specialized version of a more general format supposedly developed by Namco
