@@ -2,7 +2,7 @@
 * **Codec Name:** IA8
 * **Found in:** Gamecube/Wii games and possibly other Nintendo related games
 * **Type:** Color encoding
-* **Endiannes:** Any
+* **Endianness:** Any
 * **Rainbow's implementation:** [ColorCodecIA8](https://github.com/marco-calautti/Rainbow/blob/master/Rainbow.ImgLib/ImgLib/Encoding/Implementation/ColorCodecIA8.cs)
 * **Additional info:** N/A
 
