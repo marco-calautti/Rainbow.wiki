@@ -1,7 +1,7 @@
 In order to build Rainbow you will need **git** installed and included in your PATH environment variable.
 
 ## Windows
-On Windows you will need the .NET Framework 4.0 and Visual Studio Community 2015.
+On Windows you will need a recent version of Visual Studio Community (2015 and 2019 should work just fine).
 
 Move to a directory with write permissions and clone the repository:
 
@@ -16,7 +16,7 @@ Select **Release** as the build configuration and press F6.
 The compiled files will be found in Rainbow.App\bin\v3.5\Release.
 
 ## Linux/OSX: 
-On Linux, install MonoDevelop along with all its dependencies with your distribution's package manager.
+On Linux, you can insta MonoDevelop along with all its dependencies with your distribution's package manager.
 
 On OSX, download Xamarin Studio from the [official site](http://www.monodevelop.com/download/) along with the Mono+GTK# package.
 You will also need the XCode command line tools. Please refer to [this guide](http://www.hongkiat.com/blog/mountain-lion-git-fix/).
